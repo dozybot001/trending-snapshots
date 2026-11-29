@@ -1,0 +1,192 @@
+[
+ {
+  "rank": 1,
+  "name": "Nutlope/hallmark",
+  "url": "https://github.com/Nutlope/hallmark",
+  "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+  "language": "CSS",
+  "stars": 62581,
+  "forks": 3454,
+  "periodStars": 22657
+ },
+ {
+  "rank": 2,
+  "name": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "language": "JavaScript",
+  "stars": 79698,
+  "forks": 5411,
+  "periodStars": 28876
+ },
+ {
+  "rank": 3,
+  "name": "milind-soni/OpenMausBot",
+  "url": "https://github.com/milind-soni/OpenMausBot",
+  "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+  "language": "TypeScript",
+  "stars": 28858,
+  "forks": 4100,
+  "periodStars": 23013
+ },
+ {
+  "rank": 4,
+  "name": "pingdotgg/t3code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+  "language": "TypeScript",
+  "stars": 83084,
+  "forks": 14630,
+  "periodStars": 52086
+ },
+ {
+  "rank": 5,
+  "name": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Public repository for Agent Skills",
+  "language": "Python",
+  "stars": 201994,
+  "forks": 23639,
+  "periodStars": 17984
+ },
+ {
+  "rank": 6,
+  "name": "thedotmack/claude-mem",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+  "language": "TypeScript",
+  "stars": 120468,
+  "forks": 10478,
+  "periodStars": 17127
+ },
+ {
+  "rank": 7,
+  "name": "Jakeschincariol/instagram-agent-skill",
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+  "language": "Python",
+  "stars": 10169,
+  "forks": 1684,
+  "periodStars": 6628
+ },
+ {
+  "rank": 8,
+  "name": "backnotprop/plannotator",
+  "url": "https://github.com/backnotprop/plannotator",
+  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+  "language": "TypeScript",
+  "stars": 15576,
+  "forks": 1486,
+  "periodStars": 5859
+ },
+ {
+  "rank": 9,
+  "name": "Ebony-Vinyl/dsh-our-free-model",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+  "language": "JavaScript",
+  "stars": 89910,
+  "forks": 2549,
+  "periodStars": 44500
+ },
+ {
+  "rank": 10,
+  "name": "HKUDS/DeepTutor",
+  "url": "https://github.com/HKUDS/DeepTutor",
+  "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
+  "language": "Python",
+  "stars": 64060,
+  "forks": 7729,
+  "periodStars": 17009
+ },
+ {
+  "rank": 11,
+  "name": "yetone/magpie",
+  "url": "https://github.com/yetone/magpie",
+  "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+  "language": "Go",
+  "stars": 42949,
+  "forks": 3948,
+  "periodStars": 18815
+ },
+ {
+  "rank": 12,
+  "name": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "language": "Rust",
+  "stars": 118583,
+  "forks": 7105,
+  "periodStars": 27494
+ },
+ {
+  "rank": 13,
+  "name": "sherlock-project/sherlock",
+  "url": "https://github.com/sherlock-project/sherlock",
+  "description": "Hunt down social media accounts by username across social networks",
+  "language": "Python",
+  "stars": 118975,
+  "forks": 13571,
+  "periodStars": 24113
+ },
+ {
+  "rank": 14,
+  "name": "AgriciDaniel/claude-seo",
+  "url": "https://github.com/AgriciDaniel/claude-seo",
+  "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+  "language": "Python",
+  "stars": 33126,
+  "forks": 3997,
+  "periodStars": 10084
+ },
+ {
+  "rank": 15,
+  "name": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "language": "TypeScript",
+  "stars": 13947,
+  "forks": 1706,
+  "periodStars": 5210
+ },
+ {
+  "rank": 16,
+  "name": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "language": "TypeScript",
+  "stars": 92168,
+  "forks": 8600,
+  "periodStars": 17828
+ },
+ {
+  "rank": 17,
+  "name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python",
+  "stars": 27468,
+  "forks": 2853,
+  "periodStars": 21662
+ },
+ {
+  "rank": 18,
+  "name": "kajisho5/ffmpeg-skill",
+  "url": "https://github.com/kajisho5/ffmpeg-skill",
+  "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "language": "Python",
+  "stars": 12336,
+  "forks": 1021,
+  "periodStars": 9025
+ },
+ {
+  "rank": 19,
+  "name": "vercel-labs/agent-browser",
+  "url": "https://github.com/vercel-labs/agent-browser",
+  "description": "Browser automation CLI for AI agents",
+  "language": "Rust",
+  "stars": 54513,
+  "forks": 3798,
+  "periodStars": 9856
+ }
+]
