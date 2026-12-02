@@ -5,9 +5,9 @@
   "url": "https://github.com/backnotprop/plannotator",
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
   "language": "TypeScript",
-  "stars": 16022,
-  "forks": 1415,
-  "periodStars": 1258
+  "stars": 16176,
+  "forks": 1428,
+  "periodStars": 1222
  },
  {
   "rank": 2,
@@ -15,9 +15,9 @@
   "url": "https://github.com/google-labs-code/stitch-skills",
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
   "language": "TypeScript",
-  "stars": 15165,
-  "forks": 1816,
-  "periodStars": 2555
+  "stars": 15614,
+  "forks": 1855,
+  "periodStars": 2622
  },
  {
   "rank": 3,
@@ -25,9 +25,9 @@
   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
   "description": "Keep your coding agent up to date with the latest web best practices",
   "language": "TypeScript",
-  "stars": 12189,
-  "forks": 798,
-  "periodStars": 1547
+  "stars": 12379,
+  "forks": 807,
+  "periodStars": 1487
  },
  {
   "rank": 4,
@@ -35,9 +35,9 @@
   "url": "https://github.com/n8n-io/nod",
   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
   "language": "TypeScript",
-  "stars": 5891,
-  "forks": 851,
-  "periodStars": 2264
+  "stars": 6175,
+  "forks": 899,
+  "periodStars": 2504
  },
  {
   "rank": 5,
@@ -45,9 +45,9 @@
   "url": "https://github.com/alibaba/open-code-review",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "language": "Go",
-  "stars": 57668,
-  "forks": 4653,
-  "periodStars": 1889
+  "stars": 57877,
+  "forks": 4673,
+  "periodStars": 1761
  },
  {
   "rank": 6,
@@ -55,9 +55,9 @@
   "url": "https://github.com/mvanhorn/last30days-skill",
   "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
   "language": "Python",
-  "stars": 78737,
-  "forks": 7122,
-  "periodStars": 4887
+  "stars": 79431,
+  "forks": 7233,
+  "periodStars": 4939
  },
  {
   "rank": 7,
@@ -65,9 +65,9 @@
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "description": "Chrome DevTools for coding agents",
   "language": "TypeScript",
-  "stars": 60063,
-  "forks": 4846,
-  "periodStars": 1006
+  "stars": 60188,
+  "forks": 4853,
+  "periodStars": 969
  },
  {
   "rank": 8,
@@ -75,9 +75,9 @@
   "url": "https://github.com/tradermonty/claude-trading-skills",
   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
   "language": "Python",
-  "stars": 9327,
-  "forks": 1546,
-  "periodStars": 1300
+  "stars": 9485,
+  "forks": 1555,
+  "periodStars": 1116
  },
  {
   "rank": 9,
@@ -85,9 +85,9 @@
   "url": "https://github.com/ag-ui-protocol/ag-ui",
   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
   "language": "TypeScript",
-  "stars": 22359,
-  "forks": 2112,
-  "periodStars": 947
+  "stars": 22474,
+  "forks": 2115,
+  "periodStars": 883
  },
  {
   "rank": 10,
@@ -95,9 +95,9 @@
   "url": "https://github.com/meta/astryx",
   "description": "An open source design system that's fully customizable and agent ready",
   "language": "TypeScript",
-  "stars": 34273,
-  "forks": 2669,
-  "periodStars": 1655
+  "stars": 34438,
+  "forks": 2681,
+  "periodStars": 1529
  },
  {
   "rank": 11,
@@ -105,9 +105,9 @@
   "url": "https://github.com/pookjw/HermesEnabler",
   "description": "Enable Hermès Watch Faces on any Apple Watch devices",
   "language": "Objective-C",
-  "stars": 2717,
-  "forks": 216,
-  "periodStars": 259
+  "stars": 2755,
+  "forks": 218,
+  "periodStars": 253
  },
  {
   "rank": 12,
@@ -115,9 +115,9 @@
   "url": "https://github.com/we-promise/sure",
   "description": "The personal finance app for everyone (by everyone)",
   "language": "Ruby",
-  "stars": 18683,
-  "forks": 1599,
-  "periodStars": 1105
+  "stars": 18806,
+  "forks": 1617,
+  "periodStars": 1015
  },
  {
   "rank": 13,
@@ -125,9 +125,9 @@
   "url": "https://github.com/obsidianmd/obsidian-skills",
   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
   "language": "Shell",
-  "stars": 55537,
-  "forks": 3939,
-  "periodStars": 1722
+  "stars": 55807,
+  "forks": 3951,
+  "periodStars": 1935
  },
  {
   "rank": 14,
@@ -135,18 +135,18 @@
   "url": "https://github.com/dream-num/univer",
   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
   "language": "TypeScript",
-  "stars": 32304,
-  "forks": 2853,
-  "periodStars": 975
+  "stars": 32397,
+  "forks": 2858,
+  "periodStars": 826
  },
  {
   "rank": 15,
   "name": "kajisho5/ffmpeg-skill",
   "url": "https://github.com/kajisho5/ffmpeg-skill",
-  "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
-  "stars": 13297,
-  "forks": 1059,
-  "periodStars": 2904
+  "stars": 13640,
+  "forks": 1084,
+  "periodStars": 2804
  }
 ]
