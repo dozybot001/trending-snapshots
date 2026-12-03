@@ -5,9 +5,9 @@
   "url": "https://github.com/elementalsouls/Claude-BugHunter",
   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python",
-  "stars": 33062,
-  "forks": 3303,
-  "periodStars": 1593
+  "stars": 34357,
+  "forks": 3363,
+  "periodStars": 1418
  },
  {
   "rank": 2,
@@ -15,9 +15,9 @@
   "url": "https://github.com/obra/superpowers",
   "description": "An agentic skills framework & software development methodology that works.",
   "language": "Shell",
-  "stars": 331364,
-  "forks": 29652,
-  "periodStars": 975
+  "stars": 332212,
+  "forks": 29721,
+  "periodStars": 906
  },
  {
   "rank": 3,
@@ -25,9 +25,9 @@
   "url": "https://github.com/HKUDS/CLI-Anything",
   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
   "language": "Python",
-  "stars": 69920,
-  "forks": 6558,
-  "periodStars": 578
+  "stars": 70489,
+  "forks": 6612,
+  "periodStars": 588
  },
  {
   "rank": 4,
@@ -35,9 +35,9 @@
   "url": "https://github.com/jingyaogong/minimind",
   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
   "language": "Python",
-  "stars": 74774,
-  "forks": 9910,
-  "periodStars": 557
+  "stars": 75264,
+  "forks": 9971,
+  "periodStars": 512
  },
  {
   "rank": 5,
@@ -45,9 +45,9 @@
   "url": "https://github.com/cursor/plugins",
   "description": "Cursor plugin specification and official plugins",
   "language": "TypeScript",
-  "stars": 21058,
-  "forks": 2505,
-  "periodStars": 232
+  "stars": 21354,
+  "forks": 2532,
+  "periodStars": 287
  },
  {
   "rank": 6,
@@ -55,9 +55,9 @@
   "url": "https://github.com/firecrawl/firecrawl",
   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
   "language": "TypeScript",
-  "stars": 215323,
-  "forks": 11480,
-  "periodStars": 842
+  "stars": 216193,
+  "forks": 11534,
+  "periodStars": 969
  },
  {
   "rank": 7,
@@ -65,9 +65,9 @@
   "url": "https://github.com/nginx/nginx",
   "description": "The official NGINX Open Source repository.",
   "language": "C",
-  "stars": 34257,
-  "forks": 8691,
-  "periodStars": 130
+  "stars": 34347,
+  "forks": 8696,
+  "periodStars": 119
  },
  {
   "rank": 8,
@@ -75,9 +75,9 @@
   "url": "https://github.com/openvinotoolkit/openvino",
   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
   "language": "C++",
-  "stars": 13598,
-  "forks": 4040,
-  "periodStars": 157
+  "stars": 13735,
+  "forks": 4051,
+  "periodStars": 128
  },
  {
   "rank": 9,
@@ -85,19 +85,19 @@
   "url": "https://github.com/cathrynlavery/diagram-design",
   "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "language": "HTML",
-  "stars": 77833,
-  "forks": 5423,
-  "periodStars": 807
+  "stars": 78530,
+  "forks": 5460,
+  "periodStars": 761
  },
  {
   "rank": 10,
   "name": "mvanhorn/last30days-skill",
   "url": "https://github.com/mvanhorn/last30days-skill",
-  "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "language": "Python",
-  "stars": 79522,
-  "forks": 7252,
-  "periodStars": 691
+  "stars": 80187,
+  "forks": 7382,
+  "periodStars": 687
  },
  {
   "rank": 11,
@@ -105,9 +105,9 @@
   "url": "https://github.com/google-labs-code/stitch-skills",
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
   "language": "TypeScript",
-  "stars": 15664,
-  "forks": 1854,
-  "periodStars": 399
+  "stars": 16088,
+  "forks": 1843,
+  "periodStars": 493
  },
  {
   "rank": 12,
@@ -115,9 +115,9 @@
   "url": "https://github.com/mjmirza/app-store-compliance",
   "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
   "language": "Shell",
-  "stars": 10567,
-  "forks": 876,
-  "periodStars": 395
+  "stars": 10927,
+  "forks": 889,
+  "periodStars": 399
  },
  {
   "rank": 13,
@@ -125,9 +125,9 @@
   "url": "https://github.com/Tracer-Cloud/opensre",
   "description": "The open-source agent for CI/CD reliability.",
   "language": "Python",
-  "stars": 17571,
-  "forks": 2392,
-  "periodStars": 303
+  "stars": 17990,
+  "forks": 2418,
+  "periodStars": 366
  },
  {
   "rank": 14,
@@ -135,9 +135,9 @@
   "url": "https://github.com/toeverything/AFFiNE",
   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
   "language": "TypeScript",
-  "stars": 81710,
-  "forks": 6130,
-  "periodStars": 466
+  "stars": 82108,
+  "forks": 6167,
+  "periodStars": 448
  },
  {
   "rank": 15,
@@ -145,9 +145,9 @@
   "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
   "description": "The only downloader you need. 下载器的集大成者。",
   "language": "Python",
-  "stars": 23469,
-  "forks": 1650,
-  "periodStars": 771
+  "stars": 24220,
+  "forks": 1713,
+  "periodStars": 834
  },
  {
   "rank": 16,
@@ -155,8 +155,8 @@
   "url": "https://github.com/zhouxiaoka/autoclip",
   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
   "language": "Python",
-  "stars": 20938,
-  "forks": 2930,
-  "periodStars": 793
+  "stars": 21543,
+  "forks": 2987,
+  "periodStars": 702
  }
 ]
