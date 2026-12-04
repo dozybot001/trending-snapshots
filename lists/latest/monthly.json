@@ -1,202 +1,182 @@
 [
  {
   "rank": 1,
-  "name": "Nutlope/hallmark",
-  "url": "https://github.com/Nutlope/hallmark",
-  "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-  "language": "CSS",
-  "stars": 66244,
-  "forks": 3690,
-  "periodStars": 19701
- },
- {
-  "rank": 2,
-  "name": "cloudflare/security-audit-skill",
-  "url": "https://github.com/cloudflare/security-audit-skill",
-  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-  "language": "JavaScript",
-  "stars": 82066,
-  "forks": 5592,
-  "periodStars": 24416
- },
- {
-  "rank": 3,
-  "name": "milind-soni/OpenMausBot",
-  "url": "https://github.com/milind-soni/OpenMausBot",
-  "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-  "language": "TypeScript",
-  "stars": 30335,
-  "forks": 4336,
-  "periodStars": 18938
- },
- {
-  "rank": 4,
-  "name": "pingdotgg/t3code",
-  "url": "https://github.com/pingdotgg/t3code",
-  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-  "language": "TypeScript",
-  "stars": 88554,
-  "forks": 15336,
-  "periodStars": 45414
- },
- {
-  "rank": 5,
-  "name": "anthropics/skills",
-  "url": "https://github.com/anthropics/skills",
-  "description": "Public repository for Agent Skills",
-  "language": "Python",
-  "stars": 204059,
-  "forks": 23885,
-  "periodStars": 17590
- },
- {
-  "rank": 6,
-  "name": "thedotmack/claude-mem",
-  "url": "https://github.com/thedotmack/claude-mem",
-  "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-  "language": "TypeScript",
-  "stars": 121616,
-  "forks": 10595,
-  "periodStars": 10766
- },
- {
-  "rank": 7,
-  "name": "Jakeschincariol/instagram-agent-skill",
-  "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
-  "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-  "language": "Python",
-  "stars": 11776,
-  "forks": 1829,
-  "periodStars": 6997
- },
- {
-  "rank": 8,
-  "name": "backnotprop/plannotator",
-  "url": "https://github.com/backnotprop/plannotator",
-  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-  "language": "TypeScript",
-  "stars": 16362,
-  "forks": 1379,
-  "periodStars": 6555
- },
- {
-  "rank": 9,
-  "name": "Ebony-Vinyl/dsh-our-free-model",
-  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-  "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-  "language": "JavaScript",
-  "stars": 93661,
-  "forks": 2667,
-  "periodStars": 37714
- },
- {
-  "rank": 10,
-  "name": "HKUDS/DeepTutor",
-  "url": "https://github.com/HKUDS/DeepTutor",
-  "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
-  "language": "Python",
-  "stars": 65435,
-  "forks": 7873,
-  "periodStars": 11071
- },
- {
-  "rank": 11,
-  "name": "yetone/magpie",
-  "url": "https://github.com/yetone/magpie",
-  "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-  "language": "Go",
-  "stars": 45353,
-  "forks": 4174,
-  "periodStars": 16764
- },
- {
-  "rank": 12,
-  "name": "pbakaus/impeccable",
-  "url": "https://github.com/pbakaus/impeccable",
-  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-  "language": "Rust",
-  "stars": 121583,
-  "forks": 7332,
-  "periodStars": 20719
- },
- {
-  "rank": 13,
-  "name": "Jakeschincariol/replica-skill",
-  "url": "https://github.com/Jakeschincariol/replica-skill",
-  "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-  "language": "Python",
-  "stars": 11373,
-  "forks": 2087,
-  "periodStars": 4073
- },
- {
-  "rank": 14,
-  "name": "sherlock-project/sherlock",
-  "url": "https://github.com/sherlock-project/sherlock",
-  "description": "Hunt down social media accounts by username across social networks",
-  "language": "Python",
-  "stars": 120805,
-  "forks": 13719,
-  "periodStars": 25668
- },
- {
-  "rank": 15,
-  "name": "AgriciDaniel/claude-seo",
-  "url": "https://github.com/AgriciDaniel/claude-seo",
-  "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-  "language": "Python",
-  "stars": 34511,
-  "forks": 4318,
-  "periodStars": 8402
- },
- {
-  "rank": 16,
-  "name": "google-labs-code/stitch-skills",
-  "url": "https://github.com/google-labs-code/stitch-skills",
-  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-  "language": "TypeScript",
-  "stars": 16143,
-  "forks": 1846,
-  "periodStars": 7398
- },
- {
-  "rank": 17,
-  "name": "heygen-com/hyperframes",
-  "url": "https://github.com/heygen-com/hyperframes",
-  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-  "language": "TypeScript",
-  "stars": 95393,
-  "forks": 9005,
-  "periodStars": 17495
- },
- {
-  "rank": 18,
   "name": "elementalsouls/Claude-BugHunter",
   "url": "https://github.com/elementalsouls/Claude-BugHunter",
   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python",
-  "stars": 34494,
-  "forks": 3373,
+  "stars": 35025,
+  "forks": 3455,
   "periodStars": 28887
  },
  {
-  "rank": 19,
+  "rank": 2,
+  "name": "backnotprop/plannotator",
+  "url": "https://github.com/backnotprop/plannotator",
+  "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+  "language": "TypeScript",
+  "stars": 16449,
+  "forks": 1381,
+  "periodStars": 6555
+ },
+ {
+  "rank": 3,
+  "name": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "language": "TypeScript",
+  "stars": 16358,
+  "forks": 1892,
+  "periodStars": 7398
+ },
+ {
+  "rank": 4,
+  "name": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Public repository for Agent Skills",
+  "language": "Python",
+  "stars": 204231,
+  "forks": 23929,
+  "periodStars": 17590
+ },
+ {
+  "rank": 5,
+  "name": "milind-soni/OpenMausBot",
+  "url": "https://github.com/milind-soni/OpenMausBot",
+  "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+  "language": "TypeScript",
+  "stars": 30455,
+  "forks": 4342,
+  "periodStars": 18938
+ },
+ {
+  "rank": 6,
+  "name": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "language": "Python",
+  "stars": 80506,
+  "forks": 7467,
+  "periodStars": 14019
+ },
+ {
+  "rank": 7,
+  "name": "HKUDS/CLI-Anything",
+  "url": "https://github.com/HKUDS/CLI-Anything",
+  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "language": "Python",
+  "stars": 70824,
+  "forks": 6669,
+  "periodStars": 12917
+ },
+ {
+  "rank": 8,
+  "name": "pingdotgg/t3code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+  "language": "TypeScript",
+  "stars": 89019,
+  "forks": 15396,
+  "periodStars": 45414
+ },
+ {
+  "rank": 9,
+  "name": "sherlock-project/sherlock",
+  "url": "https://github.com/sherlock-project/sherlock",
+  "description": "Hunt down social media accounts by username across social networks",
+  "language": "Python",
+  "stars": 120935,
+  "forks": 13722,
+  "periodStars": 25668
+ },
+ {
+  "rank": 10,
+  "name": "p-e-w/heretic",
+  "url": "https://github.com/p-e-w/heretic",
+  "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+  "language": "Python",
+  "stars": 45382,
+  "forks": 8483,
+  "periodStars": 6410
+ },
+ {
+  "rank": 11,
+  "name": "NVIDIA/auto-ontology",
+  "url": "https://github.com/NVIDIA/auto-ontology",
+  "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+  "language": "Python",
+  "stars": 19113,
+  "forks": 1734,
+  "periodStars": 15608
+ },
+ {
+  "rank": 12,
   "name": "kajisho5/ffmpeg-skill",
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
-  "stars": 14026,
-  "forks": 1099,
+  "stars": 14156,
+  "forks": 1109,
   "periodStars": 9538
  },
  {
-  "rank": 20,
+  "rank": 13,
+  "name": "tradermonty/claude-trading-skills",
+  "url": "https://github.com/tradermonty/claude-trading-skills",
+  "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+  "language": "Python",
+  "stars": 9703,
+  "forks": 1520,
+  "periodStars": 6149
+ },
+ {
+  "rank": 14,
   "name": "vercel-labs/agent-browser",
   "url": "https://github.com/vercel-labs/agent-browser",
   "description": "Browser automation CLI for AI agents",
   "language": "Rust",
-  "stars": 55347,
-  "forks": 3860,
+  "stars": 55438,
+  "forks": 3867,
   "periodStars": 10103
+ },
+ {
+  "rank": 15,
+  "name": "google/elephant-goldfish-model",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "description": "Open-source plugin for designing and reviewing software with agents",
+  "language": "Python",
+  "stars": 24804,
+  "forks": 1835,
+  "periodStars": 13409
+ },
+ {
+  "rank": 16,
+  "name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars": 332579,
+  "forks": 29804,
+  "periodStars": 24588
+ },
+ {
+  "rank": 17,
+  "name": "ZhuLinsen/daily_stock_analysis",
+  "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+  "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+  "language": "Python",
+  "stars": 75916,
+  "forks": 59446,
+  "periodStars": 8750
+ },
+ {
+  "rank": 18,
+  "name": "LadybirdBrowser/ladybird",
+  "url": "https://github.com/LadybirdBrowser/ladybird",
+  "description": "Truly independent web browser",
+  "language": "Rust",
+  "stars": 70344,
+  "forks": 3383,
+  "periodStars": 3784
  }
 ]
