@@ -5,9 +5,9 @@
   "url": "https://github.com/backnotprop/plannotator",
   "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
   "language": "TypeScript",
-  "stars": 16341,
-  "forks": 1380,
-  "periodStars": 1177
+  "stars": 16362,
+  "forks": 1379,
+  "periodStars": 1153
  },
  {
   "rank": 2,
@@ -15,9 +15,9 @@
   "url": "https://github.com/google-labs-code/stitch-skills",
   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
   "language": "TypeScript",
-  "stars": 16088,
-  "forks": 1843,
-  "periodStars": 2668
+  "stars": 16143,
+  "forks": 1846,
+  "periodStars": 2852
  },
  {
   "rank": 3,
@@ -25,9 +25,9 @@
   "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
   "description": "Keep your coding agent up to date with the latest web best practices",
   "language": "TypeScript",
-  "stars": 12505,
-  "forks": 756,
-  "periodStars": 1420
+  "stars": 12516,
+  "forks": 757,
+  "periodStars": 1319
  },
  {
   "rank": 4,
@@ -35,9 +35,9 @@
   "url": "https://github.com/n8n-io/nod",
   "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
   "language": "TypeScript",
-  "stars": 6538,
-  "forks": 940,
-  "periodStars": 2709
+  "stars": 6572,
+  "forks": 943,
+  "periodStars": 2652
  },
  {
   "rank": 5,
@@ -45,9 +45,9 @@
   "url": "https://github.com/alibaba/open-code-review",
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "language": "Go",
-  "stars": 58040,
+  "stars": 58063,
   "forks": 4617,
-  "periodStars": 1678
+  "periodStars": 1511
  },
  {
   "rank": 6,
@@ -55,9 +55,9 @@
   "url": "https://github.com/mvanhorn/last30days-skill",
   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "language": "Python",
-  "stars": 80187,
-  "forks": 7382,
-  "periodStars": 4684
+  "stars": 80245,
+  "forks": 7393,
+  "periodStars": 4623
  },
  {
   "rank": 7,
@@ -65,9 +65,9 @@
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "description": "Chrome DevTools for coding agents",
   "language": "TypeScript",
-  "stars": 60353,
-  "forks": 4855,
-  "periodStars": 922
+  "stars": 60377,
+  "forks": 4856,
+  "periodStars": 933
  },
  {
   "rank": 8,
@@ -75,9 +75,9 @@
   "url": "https://github.com/tradermonty/claude-trading-skills",
   "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
   "language": "Python",
-  "stars": 9635,
+  "stars": 9655,
   "forks": 1515,
-  "periodStars": 1076
+  "periodStars": 1089
  },
  {
   "rank": 9,
@@ -85,9 +85,9 @@
   "url": "https://github.com/ag-ui-protocol/ag-ui",
   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
   "language": "TypeScript",
-  "stars": 22568,
+  "stars": 22577,
   "forks": 2052,
-  "periodStars": 808
+  "periodStars": 753
  },
  {
   "rank": 10,
@@ -95,9 +95,9 @@
   "url": "https://github.com/meta/astryx",
   "description": "An open source design system that's fully customizable and agent ready",
   "language": "TypeScript",
-  "stars": 34716,
-  "forks": 2701,
-  "periodStars": 1429
+  "stars": 34748,
+  "forks": 2703,
+  "periodStars": 1409
  },
  {
   "rank": 11,
@@ -105,9 +105,9 @@
   "url": "https://github.com/pookjw/HermesEnabler",
   "description": "Enable Hermès Watch Faces on any Apple Watch devices",
   "language": "Objective-C",
-  "stars": 2780,
+  "stars": 2782,
   "forks": 218,
-  "periodStars": 251
+  "periodStars": 248
  },
  {
   "rank": 12,
@@ -115,9 +115,9 @@
   "url": "https://github.com/we-promise/sure",
   "description": "The personal finance app for everyone (by everyone)",
   "language": "Ruby",
-  "stars": 18993,
-  "forks": 1604,
-  "periodStars": 945
+  "stars": 19017,
+  "forks": 1606,
+  "periodStars": 929
  },
  {
   "rank": 13,
@@ -125,9 +125,9 @@
   "url": "https://github.com/obsidianmd/obsidian-skills",
   "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
   "language": "Shell",
-  "stars": 56074,
-  "forks": 3961,
-  "periodStars": 2082
+  "stars": 56103,
+  "forks": 3962,
+  "periodStars": 2175
  },
  {
   "rank": 14,
@@ -135,9 +135,9 @@
   "url": "https://github.com/dream-num/univer",
   "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
   "language": "TypeScript",
-  "stars": 32486,
+  "stars": 32503,
   "forks": 2850,
-  "periodStars": 731
+  "periodStars": 675
  },
  {
   "rank": 15,
@@ -145,9 +145,9 @@
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
-  "stars": 13992,
-  "forks": 1096,
-  "periodStars": 2675
+  "stars": 14026,
+  "forks": 1099,
+  "periodStars": 2577
  },
  {
   "rank": 16,
@@ -155,8 +155,8 @@
   "url": "https://github.com/jiwoochris/artex-global",
   "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
   "language": "Go",
-  "stars": 5788,
-  "forks": 4315,
+  "stars": 5820,
+  "forks": 4323,
   "periodStars": 658
  }
 ]
