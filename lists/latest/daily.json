@@ -5,9 +5,9 @@
   "url": "https://github.com/mattpocock/skills",
   "description": "Skills for Real Engineers. Straight from my .agents directory.",
   "language": "Shell",
-  "stars": 338919,
-  "forks": 28603,
-  "periodStars": 743
+  "stars": 339692,
+  "forks": 28728,
+  "periodStars": 694
  },
  {
   "rank": 2,
@@ -15,9 +15,9 @@
   "url": "https://github.com/bitcoin/bitcoin",
   "description": "Bitcoin Core integration/staging tree",
   "language": "C++",
-  "stars": 90864,
-  "forks": 39474,
-  "periodStars": 47
+  "stars": 91084,
+  "forks": 39543,
+  "periodStars": 49
  },
  {
   "rank": 3,
@@ -25,9 +25,9 @@
   "url": "https://github.com/thesysdev/openui",
   "description": "The Open Standard for Generative UI",
   "language": "TypeScript",
-  "stars": 16700,
-  "forks": 1144,
-  "periodStars": 222
+  "stars": 17342,
+  "forks": 1208,
+  "periodStars": 231
  },
  {
   "rank": 4,
@@ -35,9 +35,9 @@
   "url": "https://github.com/andrewyng/openworker",
   "description": "",
   "language": "Python",
-  "stars": 20175,
-  "forks": 2900,
-  "periodStars": 291
+  "stars": 20489,
+  "forks": 2963,
+  "periodStars": 297
  },
  {
   "rank": 5,
@@ -45,9 +45,9 @@
   "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
   "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
   "language": "",
-  "stars": 21191,
-  "forks": 1709,
-  "periodStars": 58
+  "stars": 21343,
+  "forks": 1746,
+  "periodStars": 59
  },
  {
   "rank": 6,
@@ -55,48 +55,58 @@
   "url": "https://github.com/ravindu644/Droidspaces-OSS",
   "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
   "language": "Kotlin",
-  "stars": 2873,
-  "forks": 306,
-  "periodStars": 134
+  "stars": 3143,
+  "forks": 368,
+  "periodStars": 135
  },
  {
   "rank": 7,
+  "name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars": 7265,
+  "forks": 1465,
+  "periodStars": 28
+ },
+ {
+  "rank": 8,
   "name": "Infisical/infisical",
   "url": "https://github.com/Infisical/infisical",
   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
   "language": "TypeScript",
-  "stars": 31082,
-  "forks": 2517,
-  "periodStars": 102
+  "stars": 31448,
+  "forks": 2581,
+  "periodStars": 66
  },
  {
-  "rank": 8,
+  "rank": 9,
   "name": "cursor/plugins",
   "url": "https://github.com/cursor/plugins",
   "description": "Cursor plugin specification and official plugins",
   "language": "TypeScript",
-  "stars": 21514,
-  "forks": 2582,
+  "stars": 21699,
+  "forks": 2640,
   "periodStars": 279
  },
  {
-  "rank": 9,
+  "rank": 10,
   "name": "ChromeDevTools/chrome-devtools-mcp",
   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "description": "Chrome DevTools for coding agents",
   "language": "TypeScript",
-  "stars": 60440,
-  "forks": 4860,
-  "periodStars": 156
+  "stars": 60666,
+  "forks": 4920,
+  "periodStars": 158
  },
  {
-  "rank": 10,
+  "rank": 11,
   "name": "TauricResearch/TradingAgents",
   "url": "https://github.com/TauricResearch/TradingAgents",
   "description": "TradingAgents: Towards Agentic Finance Research",
   "language": "TypeScript",
-  "stars": 124716,
-  "forks": 23847,
-  "periodStars": 212
+  "stars": 125230,
+  "forks": 23939,
+  "periodStars": 215
  }
 ]

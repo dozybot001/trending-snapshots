@@ -1,0 +1,142 @@
+[
+ {
+  "rank": 1,
+  "name": "anthropics/formal-math",
+  "url": "https://github.com/anthropics/formal-math",
+  "description": "",
+  "language": "Lean",
+  "stars": 1945,
+  "forks": 252,
+  "periodStars": 761
+ },
+ {
+  "rank": 2,
+  "name": "p-e-w/heretic",
+  "url": "https://github.com/p-e-w/heretic",
+  "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+  "language": "Python",
+  "stars": 45539,
+  "forks": 8625,
+  "periodStars": 2050
+ },
+ {
+  "rank": 3,
+  "name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python",
+  "stars": 35376,
+  "forks": 3497,
+  "periodStars": 9864
+ },
+ {
+  "rank": 4,
+  "name": "zhouxiaoka/autoclip",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+  "language": "Python",
+  "stars": 22143,
+  "forks": 3076,
+  "periodStars": 4676
+ },
+ {
+  "rank": 5,
+  "name": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "language": "Python",
+  "stars": 80754,
+  "forks": 7500,
+  "periodStars": 4550
+ },
+ {
+  "rank": 6,
+  "name": "VoltAgent/awesome-design-md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "language": "",
+  "stars": 133629,
+  "forks": 14660,
+  "periodStars": 3289
+ },
+ {
+  "rank": 7,
+  "name": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "language": "HTML",
+  "stars": 79244,
+  "forks": 5550,
+  "periodStars": 4880
+ },
+ {
+  "rank": 8,
+  "name": "HKUDS/CLI-Anything",
+  "url": "https://github.com/HKUDS/CLI-Anything",
+  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "language": "Python",
+  "stars": 71047,
+  "forks": 6693,
+  "periodStars": 4236
+ },
+ {
+  "rank": 9,
+  "name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars": 332908,
+  "forks": 29832,
+  "periodStars": 6175
+ },
+ {
+  "rank": 10,
+  "name": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "language": "TypeScript",
+  "stars": 16522,
+  "forks": 1906,
+  "periodStars": 2963
+ },
+ {
+  "rank": 11,
+  "name": "stablyai/orca",
+  "url": "https://github.com/stablyai/orca",
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "language": "TypeScript",
+  "stars": 156753,
+  "forks": 10069,
+  "periodStars": 14211
+ },
+ {
+  "rank": 12,
+  "name": "toeverything/AFFiNE",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+  "language": "TypeScript",
+  "stars": 82419,
+  "forks": 6226,
+  "periodStars": 3257
+ },
+ {
+  "rank": 13,
+  "name": "yc-software/qm",
+  "url": "https://github.com/yc-software/qm",
+  "description": "Multiplayer agent harness for teams",
+  "language": "TypeScript",
+  "stars": 16289,
+  "forks": 2021,
+  "periodStars": 440
+ },
+ {
+  "rank": 14,
+  "name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars": 21699,
+  "forks": 2640,
+  "periodStars": 1667
+ }
+]
